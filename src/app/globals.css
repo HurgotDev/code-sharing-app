@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: 220 24% 11%;
+  --foreground-muted: 219 21% 27%;
+  --muted: 213 25% 85%;
+  --primary: 225 100% 62%;
+}
+
+
+body {
+  background-image: linear-gradient(to bottom right, rgba(183, 135, 245, 1), rgba(116, 62, 228, 1));
+  font-family: var(--font-outfit-sans);
+}
